@@ -4,11 +4,11 @@ funcsigs==1.0.2
 html5lib==0.9999999
 Markdown==2.2.0
 mock==2.0.0
-numpy==1.13.0
+numpy==2.3.5
 pbr==3.0.1
-protobuf==3.3.0
+protobuf==4.25.8
 six==1.10.0
-tensorflow==1.15.2
-Werkzeug==0.15.3
+tensorflow==2.12.1
+Werkzeug==3.0.6
 google-cloud-core==0.27.1
 google-cloud-storage==1.4.0
